@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/avail-banner-dark.png">
+  <img alt="avail" src="art/avail-banner-light.png">
+</picture>
+
 # Avail
 a helper package for Laravel 5
 
