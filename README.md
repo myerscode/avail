@@ -3,9 +3,6 @@
   <img alt="avail" src="art/avail-banner-light.png">
 </picture>
 
-# Avail
-a helper package for Laravel 5
-
 ## Install
 
 You can install this package via composer:
